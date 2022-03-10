@@ -2,6 +2,8 @@
 
 6. Does the data we're using have the actual COMPAS scores for all the defendants? (Are we able to reproduce ProPublica's results? -Ben's suggestion)
 
+***
+
 1. Is there any data dictionary for compas dataset that gives us an idea of what each variable means and what possible values are? (For example, in the c_charge_degree variable, what do F and M represent?)
 2. Also why does the data we bring in with the fetch_compas not have any scores? What is the outcome variable that’s being used for the confusion matrix?
 > From Sofia: 
