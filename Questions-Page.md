@@ -2,6 +2,8 @@
 
 1. Why is recall so low for white defendants for the baseline model? Is it because there aren't as many white defendants in the dataset? 
 
+> Elizabeth figure it out! Definition of recall is number of true positives out of number of true positives + false negatives.
+
 2. Did we implement prejudice remover (in-processing method) correctly?
 
 ***
