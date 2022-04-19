@@ -1,3 +1,11 @@
+**Questions for Sofia** April 22nd Meeting
+
+1. Why is recall so low for white defendants for the baseline model? Is it because there aren't as many white defendants in the dataset? 
+
+2. Did we implement prejudice remover (in-processing method) correctly?
+
+***
+
 **Questions for Sofia** March 11th Meeting
 
 6. Does the data we're using have the actual COMPAS scores for all the defendants? (Are we able to reproduce ProPublica's results? -Ben's suggestion)
